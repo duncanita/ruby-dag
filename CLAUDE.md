@@ -1,5 +1,11 @@
 # CLAUDE.md
 
+## Solo-maintainer operating model
+
+Plan maintainer-owned work for a single human operator unless the repository owner explicitly delegates a specific task. This does not change the contribution policy or any existing contributor's agreed scope. Do not assume a team, backup, contractor or other third party, or ask the owner to reconfirm that default.
+
+Agents can still do authorized work. Do not involve third parties without explicit direction. If a requirement cannot be met by one person, state the constraint and propose a feasible alternative. This does not change existing access, review, merge, or deployment approvals.
+
 ## What this is
 
 Ruby PORO DAG library targeting Roadmap v3.4. The kernel is the deterministic
